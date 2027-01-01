@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Privacy Policy — Mom's Kitchen</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 780px; margin: 40px auto; padding: 0 20px; line-height: 1.65; color: #241C18; background: #FFFBF7; }
+  h1 { color: #C85A2B; margin-bottom: 4px; }
+  h2 { color: #2B1E17; margin-top: 28px; border-bottom: 1px solid #EADAD0; padding-bottom: 6px; }
+  .meta { color: #6D5D53; font-size: 0.92rem; margin-bottom: 24px; }
+  .box { background: #FFF3E8; border: 1px solid #EADAD0; border-radius: 12px; padding: 14px 18px; }
+</style>
+</head>
+<body>
+  <h1>Privacy Policy — Mom's Kitchen</h1>
+  <p class="meta">Package: <code>com.momskitchen.chefbot</code> • Effective Date: January 1, 2027</p>
+
+  <div class="box">
+    <strong>Offline-First Promise:</strong> Your recipes, favorites, grocery lists, meal plans, calorie logs, cooking diary photos, and profile PIN are stored <strong>locally on your device</strong> in SQLite. We do not operate user-account servers or sell your personal data.
+  </div>
+
+  <h2>1. Information Stored Locally on Your Device</h2>
+  <p>Mom's Kitchen stores your display name, country/language preference, daily calorie goal, hashed PIN (PBKDF2-HMAC-SHA256), saved recipes, meal plans, grocery checklist, calorie logs, and personal Cooking Diary photos solely inside your device's private app storage. Uninstalling the app removes this local data.</p>
+
+  <h2>2. Camera, Gallery &amp; Microphone Permissions</h2>
+  <ul>
+    <li><strong>Camera &amp; Photo Picker:</strong> Used only when you actively scan a meal or barcode in Calorie Lens, or attach a dish photo to your Cooking Diary or share card.</li>
+    <li><strong>Barcode Scanning:</strong> Processed on-device via Google ML Kit Barcode Scanning. When an unknown barcode is scanned while online, only the numeric barcode string is sent to the open-source Open Food Facts API to retrieve public nutrition label data.</li>
+    <li><strong>AI Meal Photo Scan (Optional):</strong> When you tap the shutter in Food Scan mode while online, a compressed meal photo is sent securely over HTTPS to our AI vision service (Google Gemini API) solely to return dish names and nutrition estimates. Meal photos are not stored by us.</li>
+    <li><strong>Microphone (Voice Food Logger):</strong> Uses Android's built-in speech recognizer only when you tap the Voice button to convert spoken dish names into text locally for calorie logging.</li>
+  </ul>
+
+  <h2>3. On-Device Translation &amp; Notifications</h2>
+  <p>Optional recipe translation uses Google ML Kit on-device language packs downloaded once over HTTPS. Optional daily streak reminders are scheduled 100% locally on your device using Android's AlarmManager.</p>
+
+  <h2>4. Advertising &amp; In-App Purchases</h2>
+  <ul>
+    <li><strong>Google AdMob:</strong> The free version displays paced interstitial and rewarded video ads via Google Mobile Ads (AdMob). AdMob may collect device identifiers and ad interaction data in accordance with <a href="https://policies.google.com/privacy" target="_blank">Google's Privacy Policy</a>.</li>
+    <li><strong>Google Play Billing:</strong> One-time Forever Premium purchases are processed securely by Google Play. We never see or store your payment card or bank details.</li>
+  </ul>
+
+  <h2>5. Children's Privacy</h2>
+  <p>Mom's Kitchen is a general-audience cooking and nutrition utility and does not knowingly collect personal information from children under 13.</p>
+
+  <h2>6. Contact Us</h2>
+  <p>If you have any questions about this Privacy Policy or your data, contact us at: <strong>support@momskitchenapp.com</strong> (replace with your developer support email before publishing).</p>
+</body>
+</html>
